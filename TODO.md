@@ -1,5 +1,4 @@
-TradeModule: Skicka iväg handelsmän, karavaner fartyg.  
-BuildingsModule: Ändra resurser på pågående byggnader, dagsverk mm.  
+TradeModule: Skicka iväg handelsmän, karavaner fartyg.   
 
 EXTRA:  
 Kalla upp milisen.  
