@@ -1,4 +1,5 @@
-TradeModule: Skicka iväg handelsmän, karavaner fartyg.   
+TradeModule: Skicka iväg handelsmän, karavaner fartyg.  
+EndOfYearModule: Bokslut!!!  
 
 EXTRA:  
 Kalla upp milisen.  
