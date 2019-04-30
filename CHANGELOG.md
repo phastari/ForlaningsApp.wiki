@@ -6,3 +6,4 @@ ManorModule: Levnadsstandard sparas.
 WeatherModule: Binäringarnas dagsverk updateras.  
 ExpensesModule: Förvaltarnas kostnad skall läggas till på utgifter -> anställda.  
 ExpensesModule: Bespisning av fattiga kostnaden är där fast checkboxen inte är i klickad.  
+BuildingsModule: Kan bygga, anställa arbetare, sätta ut resurser.  
