@@ -1,1 +1,1 @@
-.
+BuildingsModule: Kan gå ner på negativa dagsverk för arbetarna.
